@@ -1,0 +1,156 @@
+body {
+    font-family:'Times New Roman', Times, serif ;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+#backgroundVideo {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    object-fit: cover;
+}
+
+main {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+    border: 1px solid #e89ee8;
+    padding: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(2px);
+    border-radius: 6px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+}
+    
+
+h1 {
+    color: white;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    width: 100%;
+    
+}
+
+#taskInput {
+    color: black;
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;;
+    border-radius: 4px;
+}
+
+#taskInput::placeholder {
+  color: black; 
+ }  
+
+#addTask {
+    color: rgb(15, 15, 15);
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 80px;
+    height: 35px;
+    background-color: #b93fff;
+    cursor: pointer;
+}
+
+#addTask:hover {
+    background-color: #e89ee8;
+}
+
+#filters {
+    justify-content: space-between;
+    display: flex;
+    gap: 100px;
+}
+
+#filterAll {
+    color: rgb(15, 15, 15);
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100px;
+    height: 35px;
+    background-color: rgb(255, 3, 255);
+    cursor: pointer;
+}
+
+#filterAll:hover {
+    background-color: #e89ee8;
+}
+
+#filterActive {
+    color: rgb(15, 15, 15);
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100px;
+    height: 35px;
+    background-color: rgb(255, 3, 255);
+    cursor: pointer;
+}
+
+#filters button.active {
+    background-color: #e89ee8;
+    color: #b93fff;
+    border-color: #e89ee8;
+    font-weight: bold;
+}
+
+#filterActive:hover {
+    background-color: #e89ee8;
+}
+
+#filterCompleted {
+    color: rgb(15, 15, 15);
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100px;
+    height: 35px;
+    background-color: rgb(255, 3, 255);
+    cursor: pointer;
+}
+
+#filterCompleted:hover {
+    background-color: #e89ee8;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    list-style-type: none;
+    padding: 8px 0;
+    border-bottom: 1px solid #e89ee8;
+    width: 100%;
+    max-width: 400px;
+}
+
+#taskList li button {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: rgb(255, 255, 255);
+    border-radius: 4px;
+    padding: 2px 8px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+#taskList li button:hover {
+    background-color: #e89ee8;
+}

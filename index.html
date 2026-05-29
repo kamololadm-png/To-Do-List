@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./Assets/Favicon.png">
+</head>
+
+    <body>
+        <!--Background Video-->
+            <video autoplay muted loop playsinline id="backgroundVideo">
+                <source src="./Assets/Background clip.mp4" type="video/mp4">
+            </video>
+
+        <main>
+            <h1>My To-Do List</h1>
+
+            <!--Input Section-->
+            <div class="input">
+                <input type="text" id="taskInput" placeholder="Add a new task">
+                <button id="addTask">Add Task</button>
+            </div>
+
+            <!--Buttons-->
+                <section id="filters">
+                    <button id="filterAll" data-filter="all">All</button>
+                    <button id="filterActive" data-filter="active">Active</button>
+                    <button id="filterCompleted" data-filter="completed">Completed</button>
+                </section>
+
+            <ul id="taskList"></ul>
+
+            </ul>
+
+        </main>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
